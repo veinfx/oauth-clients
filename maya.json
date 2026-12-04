@@ -1,0 +1,15 @@
+{
+  "client_id": "https://veinfx.github.io/oauth-clients/maya.json",
+  "client_name": "DreamAX for Autodesk Maya",
+  "client_uri": "https://dreamax.ai/",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/dreamax/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
